@@ -8,7 +8,7 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 ## Featured work · `pact-income`
 
-Open the pinned repository below for the Python code, a one-minute demo and a two-page engineering walkthrough. The examples run locally with the standard library.
+Open [pact-income](https://github.com/gordeilukianoff-ui/pact-income) for the Python code, a one-minute demo and a two-page engineering walkthrough. The examples run locally with the standard library.
 
 - **Reporting performance.** Grouping shifts in one pass cut median runtime from 852 ms to 248 ms on 100,000 synthetic shifts. All output fields matched the baseline on this workload. The benchmark takes five measurements per version after warm-up.
 - **Extraction quality.** A draft can swap two amounts and still balance. In a replay of 100 simulated drafts, matching each amount to its source caught all 25 swaps missed by the amount-only check. Both checks accepted all 25 correct drafts.
@@ -63,4 +63,4 @@ In development, I use coding agents for selected implementation tasks, independe
 
 I’m interested in senior full-stack and applied AI engineering roles, especially projects involving test automation, reliable AI workflows and financial software.
 
-[LinkedIn](https://www.linkedin.com/in/gordeilukianoff/)
+[LinkedIn](https://www.linkedin.com/in/gordei-lukianoff-5b1b60458/)
