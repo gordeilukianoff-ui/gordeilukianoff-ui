@@ -1,8 +1,18 @@
+![PACT Software profile banner](./cover.png)
+
 # Senior Full-Stack Software Engineer
 
 **Python · FastAPI · PostgreSQL · TypeScript · React**
 
-I’m the CEO and creator of [PACT Software](https://pact.software). I wrote most of the code myself and own the architecture, testing and deployment. I started working in QA automation at 17. Today I build full-stack products where a wrong answer can change someone’s pay.
+I’m the CEO and creator of [PACT Software](https://pact.software). I started in QA automation at 17. Today I build payroll and reporting tools that let people trace a payment back to the shift, the source figures and the rules behind it.
+
+## Featured work · `pact-income`
+
+Open the pinned repository below for the Python code, a one-minute demo and a two-page engineering walkthrough. The examples run locally with the standard library.
+
+- **Reporting performance.** Grouping shifts in one pass cut median runtime from 852 ms to 248 ms on 100,000 synthetic shifts. All output fields matched the baseline on this workload. The benchmark takes five measurements per version after warm-up.
+- **Extraction quality.** A draft can swap two amounts and still balance. In a replay of 100 simulated drafts, matching each amount to its source caught all 25 swaps missed by the amount-only check. Both checks accepted all 25 correct drafts.
+- **Regression tests.** The 17 tests cover tied records, mixed currencies, partial weeks, missing data and extraction failures. The demo measures the checks on synthetic data, without live model calls.
 
 ## PACT Software · Payroll and operations
 
@@ -37,15 +47,17 @@ In development, I use coding agents for selected implementation tasks, independe
 
 ## Experience
 
-- **2026–present · PACT Software · CEO & Creator, Full-Stack Software Engineer**  
+- **Dec 2026–present · PACT Software · CEO & Creator, Full-Stack Software Engineer**  
   I build the product from business requirements through deployment and production support.
-- **2025–present · PACT Producer Agency · CEO**  
+- **Jan 2025–present · PACT Producer Agency · CEO**  
   I oversee live production and quality control for webcam studios.
 
 ## Education
 
 - **2021–2024 · IThub College** · Frontend and Backend Development
 - **2019–2021 · Kutafin Moscow State Law University (MSAL), Institute of Continuing Education** · Law (secondary vocational education)
+
+**English** · Fluent in conversation
 
 ## Open to work
 
