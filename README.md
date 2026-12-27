@@ -50,3 +50,5 @@ In development, I use coding agents for selected implementation tasks, independe
 ## Open to work
 
 I’m interested in senior full-stack and applied AI engineering roles, especially projects involving test automation, reliable AI workflows and financial software.
+
+[LinkedIn](https://www.linkedin.com/in/gordeilukianoff/)
