@@ -6,13 +6,25 @@
 
 I’m the CEO and creator of [PACT Software](https://pact.software). I started in QA automation at 17. Today I build payroll and reporting tools that let people trace a payment back to the shift, the source figures and the rules behind it.
 
-## Featured work · `pact-income`
+## Featured work
 
-Open [pact-income](https://github.com/gordeilukianoff-ui/pact-income) for the Python code, a one-minute demo and a two-page engineering walkthrough. The examples run locally with the standard library.
+### [pact-ai-validation](https://github.com/gordeilukianoff-ui/pact-ai-validation) · Can the fee and the payout trade places?
 
-- **Reporting performance.** Grouping shifts in one pass cut median runtime from 852 ms to 248 ms on 100,000 synthetic shifts. All output fields matched the baseline on this workload. The benchmark takes five measurements per version after warm-up.
-- **Extraction quality.** A draft can swap two amounts and still balance. In a replay of 100 simulated drafts, matching each amount to its source caught all 25 swaps missed by the amount-only check. Both checks accepted all 25 correct drafts.
-- **Regression tests.** The 17 tests cover tied records, mixed currencies, partial weeks, missing data and extraction failures. The demo measures the checks on synthetic data, without live model calls.
+Both $100 − $10 = $90 and $100 − $90 = $10 balance. The verifier checks the label, source line, currency and amount for each field. Across 840 synthetic cases it accepted all 120 originals and routed all 720 altered cases to review. Checking arithmetic and the set of amounts alone missed 240 changes.
+
+[Replay the experiment](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py) · [Run locally with Qwen3.5 4B](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/local_run.py)
+
+On six consistent sample documents, three plain JSON replies matched the expected format and values. With JSON Schema, six matched. Two more documents contained conflicting figures or currencies and went to review in both runs.
+
+### [pact-income](https://github.com/gordeilukianoff-ui/pact-income) · Shift reporting
+
+Grouping shifts in one pass cut median runtime from 852 ms to 248 ms on 100,000 synthetic shifts. All output fields matched the baseline on this workload. The benchmark takes five measurements per version after warm-up.
+
+[17 tests and benchmark instructions](https://github.com/gordeilukianoff-ui/pact-income#reproduce-the-checks) · [One-minute demo](https://github.com/gordeilukianoff-ui/pact-income/blob/main/demo.mp4) · [Engineering walkthrough](https://github.com/gordeilukianoff-ui/pact-income/blob/main/engineering.pdf)
+
+### [pact-ledger](https://github.com/gordeilukianoff-ui/pact-ledger) · What happens when a retry arrives after month-end?
+
+The original request returns the same transfer ID after close. A correction goes into an open month and leaves the earlier balance intact. This standalone SQLite example includes [13 tests](https://github.com/gordeilukianoff-ui/pact-ledger/blob/main/test_ledger.py) and a [stress run](https://github.com/gordeilukianoff-ui/pact-ledger/blob/main/stress.py) that repeats four races 50 times.
 
 ## PACT Software · Payroll and operations
 
