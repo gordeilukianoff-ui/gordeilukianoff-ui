@@ -3,9 +3,7 @@
   <img src="banner-light.png" alt="Gordei Lukianoff, signed in points of light. The line under the name is 381 dots, one for every change merged into Pact from 14 to 27 December 2026.">
 </picture>
 
-**Developer from Ukraine. Creator of [Pact](https://pact.software). I take a product from an idea to a running server, with AI agents as my engineering team.**
-
-I set the architecture, the rules and the bar for quality. AI agents write the code under them. Tests and independent checks decide what is accepted, and I answer for the result.
+**Software Developer from Ukraine. Creator of [Pact](https://pact.software). I take a product from an idea to a running server.**
 
 **Open to roles and projects:** [glukianoff@pm.me](mailto:glukianoff@pm.me)
 
