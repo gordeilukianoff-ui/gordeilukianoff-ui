@@ -31,7 +31,7 @@ In development, I use coding agents for selected implementation tasks, independe
 | --- | --- |
 | Backend | Python, FastAPI, PostgreSQL, Alembic |
 | Frontend | TypeScript, React, Vite, WebGL2, web accessibility and reduced-motion support |
-| AI and automation | Claude API, multi-agent development, Whisper, Tesseract OCR, Telegram Bot API |
+| AI and automation | multi-agent development, Whisper, Tesseract OCR, Telegram Bot API |
 | Testing and static analysis | pytest, mypy, Vitest, Playwright, ESLint, Ruff |
 | Infrastructure | Docker, Linux, Caddy, GitHub Actions |
 
