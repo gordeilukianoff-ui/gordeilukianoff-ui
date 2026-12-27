@@ -2,15 +2,13 @@
 
 **Python · FastAPI · PostgreSQL · TypeScript · React**
 
-I build software from the first business rule through deployment and production support. I started working in QA automation at 17. I still start a design review with two questions. What could go wrong? How would we catch it?
+I’m the CEO and creator of [PACT Software](https://pact.software). I wrote most of the code myself and own the architecture, testing and deployment. I started working in QA automation at 17. Today I build full-stack products where a wrong answer can change someone’s pay.
 
-I created [Pact](https://pact.software) and wrote most of its code myself. I use AI agents for selected implementation tasks, independent code review and testing. I own the architecture and decide what ships.
-
-## Pact · Payroll and operations software
+## PACT Software · Payroll and operations
 
 One shift can generate earnings for up to five people. When someone asks how their share was calculated, they can trace each line of their payslip back to the original figures and the rules used to split them.
 
-I took Pact from its first commit to a live server in two weeks. The project includes more than **2,600 automated tests** and a user interface in **five languages**.
+I took PACT from its first commit to a live server in two weeks. The project includes more than **2,600 automated tests** and a user interface in **five languages**.
 
 | Engineering problem | How I solved it |
 | --- | --- |
@@ -20,6 +18,12 @@ I took Pact from its first commit to a live server in two weeks. The project inc
 | Architecture | Keep business domains in a modular monolith. Document the alternatives and trade-offs behind design decisions. |
 | Release quality | Combine strict type checks, unit tests, database integration tests and browser tests with independent review. |
 | Production operations | Deploy hardened containers, monitor the service and test encrypted backups by restoring them. |
+
+### How I use AI
+
+In the product, the model proposes an amount and the software checks whether it appears in the source. That check alone cannot tell a gross amount from a net payment when both are present. A person reviews the result before it reaches the ledger.
+
+In development, I use coding agents for selected implementation tasks, independent review and testing. I decide what ships.
 
 ## Tools I work with
 
@@ -31,6 +35,18 @@ I took Pact from its first commit to a live server in two weeks. The project inc
 | Testing and static analysis | pytest, mypy, Vitest, Playwright, ESLint, Ruff |
 | Infrastructure | Docker, Linux, Caddy, GitHub Actions |
 
+## Experience
+
+- **2026–present · PACT Software · CEO & Creator, Full-Stack Software Engineer**  
+  I build the product from business requirements through deployment and production support.
+- **2025–present · PACT Producer Agency · CEO**  
+  I oversee live production and quality control for webcam studios.
+
+## Education
+
+- **2021–2024 · IThub College** · Frontend and Backend Development
+- **2019–2021 · Kutafin Moscow State Law University (MSAL), Institute of Continuing Education** · Law (secondary vocational education)
+
 ## Open to work
 
-I’m interested in senior full-stack and backend roles at AI startups and product teams working on financial systems, developer tools or business automation.
+I’m interested in senior full-stack and applied AI engineering roles, especially projects involving test automation, reliable AI workflows and financial software.
