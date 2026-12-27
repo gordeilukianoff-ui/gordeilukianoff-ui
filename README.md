@@ -25,11 +25,11 @@ The source is private. I am glad to walk you through the architecture and the de
 
 ## What I do, and where it shows
 
-| | In Pact |
-|---|---|
+| Skill | In Pact |
+|:---|:---|
 | **Product** | The whole path: scope, business rules, prices, interface, launch |
 | **Architecture** | One modular monolith, every decision written down with its reason and what was turned down |
-| **Financial systems** | Whole cents only, an append-only ledger, closed periods that never change, every payslip line with its "why" |
+| **Financial systems** | Whole cents only, an append-only ledger, closed periods that never change, every payslip line with its “why” |
 | **AI in production** | A model proposes, code verifies the amount against the source text, a person confirms |
 | **Leading AI agents** | One set of rules for all, separate agents that build, review and attack |
 | **Security** | Tenant isolation in the application and in PostgreSQL row-level security, passkeys, envelope encryption, threat models |
