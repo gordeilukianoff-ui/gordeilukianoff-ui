@@ -1,6 +1,3 @@
-![Uploading cover.png…]()
-
-
 # Senior Full-Stack Software Engineer
 
 **Python · FastAPI · PostgreSQL · TypeScript · React**
