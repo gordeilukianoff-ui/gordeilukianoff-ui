@@ -63,6 +63,8 @@ In development, I use coding agents for selected implementation tasks, independe
   I build the product from business requirements through deployment and production support.
 - **Jan 2025–present · PACT Producer Agency · CEO**  
   I oversee live production and quality control for webcam studios.
+- **2024–2025 · Russian Post (Почта России) · Software Tester**  
+  I tested software for the Electronic Publications (Электронные издания) project.
 
 ## Education
 
