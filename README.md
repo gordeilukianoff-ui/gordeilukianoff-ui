@@ -14,6 +14,10 @@ A settlement has two payouts. Both balance. In [C11](https://github.com/gordeilu
 
 [The wrong payout balances. A 624-call test of three models and OCR](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Interactive replay](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation) · [Reproduce the results](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/scans)
 
+**Research publication** · [Reporting-period selection in financial document extraction](https://doi.org/10.5281/zenodo.25754710) · Zenodo dataset, 2026 · [BibTeX](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/citation.bib)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754710.svg)](https://doi.org/10.5281/zenodo.25754710)
+
 Earlier work · [Currency and citation checks across 100 Qwen replies](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/contracts.md) · [840 controlled cases](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py)
 
 ### [pact-income](https://github.com/gordeilukianoff-ui/pact-income) · Shift reporting
