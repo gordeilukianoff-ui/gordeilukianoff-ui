@@ -8,15 +8,13 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 ## Featured work
 
-### [pact-ai-validation](https://github.com/gordeilukianoff-ui/pact-ai-validation) · Can the fee and the payout trade places?
+### [pact-ai-validation](https://github.com/gordeilukianoff-ui/pact-ai-validation) · Which period did the model read?
 
-Both $100 − $10 = $90 and $100 − $90 = $10 balance. The verifier checks the label, source line, currency and amount for each field. Across 840 synthetic cases it accepted all 120 originals and routed all 720 altered cases to review. Checking arithmetic and the set of amounts alone missed 240 changes.
+A settlement has two payouts. Both balance. In [C11](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/scans/images/C11-print.png), moving only the headings changes the correct answer by $160.72. I tested Llama 3.2 1B, Gemma 3 1B and Qwen3.5 4B on synthetic statements with 144 OCR images and 624 recorded replies.
 
-[Engineering note: Qwen got 26 statements right instead of 8. Why did one more need review?](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Interactive demo](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation)
+[The wrong payout balances. A 624-call test of three models and OCR](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Interactive replay](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation) · [Reproduce the results](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/scans)
 
-[Replay the experiment](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py) · [Run locally with Qwen3.5 4B](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/local_run.py)
-
-On six consistent sample documents, three plain JSON replies matched the expected format and values. With JSON Schema, six matched. Two more documents contained conflicting figures or currencies and went to review in both runs.
+Earlier work · [Currency and citation checks across 100 Qwen replies](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/contracts.md) · [840 controlled cases](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py)
 
 ### [pact-income](https://github.com/gordeilukianoff-ui/pact-income) · Shift reporting
 
