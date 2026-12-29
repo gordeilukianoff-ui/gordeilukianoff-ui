@@ -12,7 +12,7 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 Both $100 − $10 = $90 and $100 − $90 = $10 balance. The verifier checks the label, source line, currency and amount for each field. Across 840 synthetic cases it accepted all 120 originals and routed all 720 altered cases to review. Checking arithmetic and the set of amounts alone missed 240 changes.
 
-[Engineering note: How a nine-euro payout became nine dollars in valid JSON](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Interactive demo](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation)
+[Engineering note: Qwen got 26 statements right instead of 8. Why did one more need review?](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Interactive demo](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation)
 
 [Replay the experiment](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py) · [Run locally with Qwen3.5 4B](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/local_run.py)
 
