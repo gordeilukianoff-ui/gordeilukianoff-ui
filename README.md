@@ -8,6 +8,12 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 ## Featured work
 
+### [When Both Columns Balance](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/period-study)
+
+How can two models agree on a payout and still miss $5,000? On one statement OCR read the leading 5 as a dollar sign. This study tests how much checking four versions of the same table can catch, and where arithmetic helps.
+
+[Paper](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/paper.pdf) · [20,000 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-period-selection-20k) · [Zenodo](https://doi.org/10.5281/zenodo.25765332) · [BibTeX](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/citation.bib)
+
 ### [pact-ai-validation](https://github.com/gordeilukianoff-ui/pact-ai-validation) · Which period did the model read?
 
 A settlement has two payouts. Both balance. In [C11](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/scans/images/C11-print.png), moving only the headings changes the correct answer by $160.72. I tested Llama 3.2 1B, Gemma 3 1B and Qwen3.5 4B on synthetic statements with 144 OCR images and 624 recorded replies.
