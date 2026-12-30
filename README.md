@@ -8,25 +8,13 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 ## Featured work
 
-### [When Both Columns Balance](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/period-study)
+### [When Both Columns Balance](https://zenodo.org/records/25765332)
 
 [![DOI for 20,000 responses](https://zenodo.org/badge/DOI/10.5281/zenodo.25765332.svg)](https://doi.org/10.5281/zenodo.25765332)
 
 OCR turned `$5,491.82` into `$491.82`. Two models agreed on the wrong payout across four versions of the same table. On 1,000 synthetic statements, I tested when swapping headers and values can expose a mistake and when the other rows are needed to catch it.
 
-[Paper](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/paper.pdf) · [20,000 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-period-selection-20k) · [Zenodo · 20,000 responses](https://doi.org/10.5281/zenodo.25765332) · [BibTeX](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/citation.bib)
-
-### Pilot study · [pact-ai-validation](https://github.com/gordeilukianoff-ui/pact-ai-validation) · Which period did the model read?
-
-A settlement has two payouts. Both balance. In [C11](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/scans/images/C11-print.png), moving only the headings changes the correct answer by $160.72. I tested Llama 3.2 1B, Gemma 3 1B and Qwen3.5 4B on synthetic statements with 144 OCR images and 624 recorded replies.
-
-[The wrong payout balances. A 624-call test of three models and OCR](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/currency.md) · [Browse 624 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-period-selection) · [Interactive replay](https://huggingface.co/spaces/gordeilukianoff-ui/pact-ai-validation) · [Reproduce the results](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/scans)
-
-**Pilot dataset · 624 responses** · [Reporting-period selection in financial document extraction](https://doi.org/10.5281/zenodo.25754710) · Zenodo dataset, 2026 · [BibTeX](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/citation.bib)
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25754710.svg)](https://doi.org/10.5281/zenodo.25754710)
-
-Earlier work · [Currency and citation checks across 100 Qwen replies](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/contracts.md) · [840 controlled cases](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/evaluate.py)
+[Paper](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/paper.pdf) · [20,000 responses](https://huggingface.co/datasets/gordeilukianoff-ui/pact-period-selection-20k) · [Code and methods](https://github.com/gordeilukianoff-ui/pact-ai-validation/tree/main/period-study) · [BibTeX](https://github.com/gordeilukianoff-ui/pact-ai-validation/blob/main/period-study/citation.bib)
 
 ### [pact-income](https://github.com/gordeilukianoff-ui/pact-income) · Shift reporting
 
