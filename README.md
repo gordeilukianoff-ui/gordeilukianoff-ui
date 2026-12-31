@@ -8,6 +8,12 @@ I’m the CEO and creator of [PACT Software](https://pact.software). I started i
 
 ## Featured work
 
+### [When four models read the same OCR transcript](https://github.com/gordeilukianoff-ui/pact-verify/tree/main/research)
+
+A payout of $1,437.18 became $1,437.28 during OCR. All four models copied the same wrong amount. Across 5,000 synthetic statements, the models unanimously selected an amount present in the original OCR text 270 times. **49 of those decisions were wrong.** The case study shows which errors a stricter vote caught and how many correct answers it sent to review.
+
+[100,000 responses and scoring tables](https://github.com/gordeilukianoff-ui/pact-verify/releases/tag/consensus-100k-v1) · [Replay instructions](https://github.com/gordeilukianoff-ui/pact-verify/tree/main/research#replay-without-running-any-models) · [PACT Verify SDK](https://pypi.org/project/pact-verify-sdk/)
+
 ### [When Both Columns Balance](https://zenodo.org/records/25765332)
 
 [![DOI for 20,000 responses](https://zenodo.org/badge/DOI/10.5281/zenodo.25765332.svg)](https://doi.org/10.5281/zenodo.25765332)
